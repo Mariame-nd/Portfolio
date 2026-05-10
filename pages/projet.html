@@ -154,7 +154,7 @@
     </footer>
 
     <script>
-        const menu = document.querySelector('#mobile-menu');
+       const menu = document.querySelector('#mobile-menu');
         const menuLinks = document.querySelector('#nav-list');
         const themeBtn = document.querySelector('#theme-toggle');
 
@@ -178,26 +178,6 @@
         function updateThemeIcon(t) {
             themeBtn.querySelector('i').className = t === 'dark' ? 'bx bx-sun' : 'bx bx-moon';
         }
-
-        const searchInput = document.getElementById('searchInput');
-        const searchBtn = document.getElementById('searchBtn');
-        const projectCards = document.querySelectorAll('.project-card');
-
-        function filterProjects() {
-            const searchText = searchInput.value.toLowerCase();
-            projectCards.forEach(card => {
-                const title = card.querySelector('h4').innerText.toLowerCase();
-                const desc = card.querySelector('p').innerText.toLowerCase();
-                if (title.includes(searchText) || desc.includes(searchText)) {
-                    card.style.display = "block";
-                } else {
-                    card.style.display = "none";
-                }
-            });
-        }
-
-        searchBtn.addEventListener('click', filterProjects);
-        searchInput.addEventListener('keyup', filterProjects);
     </script>
 </body>
 
